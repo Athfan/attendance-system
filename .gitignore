@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+.venv-1/
+attendance_env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+
+# Dataset (optional, if it contains real faces)
+attendence_system/dataset/
